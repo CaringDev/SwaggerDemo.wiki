@@ -1,0 +1,5 @@
+- Configure all tooling consistently
+- Annotate Methods and Parameters heavily
+- Use XML comments
+- `_.MapType<CustomSerialized>`
+- Apply best practices (CI, CD) to ensure everything works all the time
